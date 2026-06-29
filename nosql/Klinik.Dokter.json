@@ -1,0 +1,14 @@
+[{
+  "_id": {
+    "$oid": "6a3904022523925ac4b15f40"
+  },
+  "nama": "Dr. Andi Pratama",
+  "spesialis": "Umum"
+},
+{
+  "_id": {
+    "$oid": "6a3905cb2523925ac4b15f5c"
+  },
+  "nama": "Dr. Rina Sari",
+  "spesialis": "Kulit & Kelamin"
+}]

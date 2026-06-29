@@ -1,0 +1,16 @@
+[{
+  "_id": {
+    "$oid": "6a38ff802523925ac4b15ef6"
+  },
+  "nama": "Budi Santoso",
+  "umur": 25,
+  "no_hp": "08123456789"
+},
+{
+  "_id": {
+    "$oid": "6a3905612523925ac4b15f48"
+  },
+  "nama": "Siti Aminah",
+  "umur": 30,
+  "no_hp": "082233445566"
+}]

@@ -1,0 +1,18 @@
+[{
+  "_id": {
+    "$oid": "6a3900d92523925ac4b15f02"
+  },
+  "dokter_nama": "Dr. Andi Pratama",
+  "hari": "Senin",
+  "jam_mulai": "09:00",
+  "jam_selesai": "12:00"
+},
+{
+  "_id": {
+    "$oid": "6a3905882523925ac4b15f4e"
+  },
+  "dokter_nama": "Dr. Rina Sari",
+  "hari": "Selasa",
+  "jam_mulai": "13:00",
+  "jam_selesai": "16:00"
+}]
